@@ -16,10 +16,11 @@ else:
     save_data = {"active_player": None, "profiles": {}}
 
 if save_data["active_player"] is None or len(save_data["profiles"]) == 0:
-    print("It's time to create your firs account")
+    print("It's time to create your first account")
     name = ""
     while not name:
-        name = input("What name would you like to choose: ").strip()
+
+        name = input("What name would you like to choose:\n> ").strip()
 
     save_data["profiles"][name] = {
         "points": 0,
@@ -57,8 +58,11 @@ while True:
     elif command == "help":
         print("commands: fish, shop, settings, help, exit")
 
-    elif command == "jajo":
-        print("http://127.0.0.1:7860/")
+    elif command == "account_create":
+        new_name = input("what would you like to name your next account? \n> ").strip()
+
+    elif command == "account_switch":
+        print("a")
 
     elif command == "exit":
         break
